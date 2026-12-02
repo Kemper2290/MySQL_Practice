@@ -1,0 +1,5 @@
+C:\Users\Kempe\OneDrive\CppProjects\MySQL_Test\DatabaseProject1\bin\Debug\DatabaseProject1.dacpac
+C:\Users\Kempe\OneDrive\CppProjects\MySQL_Test\DatabaseProject1\obj\Debug\Model.xml
+C:\Users\Kempe\OneDrive\CppProjects\MySQL_Test\DatabaseProject1\obj\Debug\refactor.xml
+C:\Users\Kempe\OneDrive\CppProjects\MySQL_Test\DatabaseProject1\obj\Debug\postdeploy.sql
+C:\Users\Kempe\OneDrive\CppProjects\MySQL_Test\DatabaseProject1\obj\Debug\predeploy.sql

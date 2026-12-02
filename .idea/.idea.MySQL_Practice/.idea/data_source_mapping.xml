@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/27b71625-eb6d-4706-92f6-3e25da1aa2a3/console.sql" value="27b71625-eb6d-4706-92f6-3e25da1aa2a3" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/27b71625-eb6d-4706-92f6-3e25da1aa2a3/console_1.sql" value="27b71625-eb6d-4706-92f6-3e25da1aa2a3" />
+    <file url="file://$PROJECT_DIR$/.idea/.idea.MySQL_Test/.idea/queries/Query_1.sql" value="fd7fb339-3490-49de-986e-818cc0d2d779" />
+    <file url="file://$PROJECT_DIR$/.idea/.idea.MySQL_Test/.idea/queries/Query_3.sql" value="27b71625-eb6d-4706-92f6-3e25da1aa2a3" />
+    <file url="file://$PROJECT_DIR$/DatabaseProject1/LeetCodeProblems.sql" value="27b71625-eb6d-4706-92f6-3e25da1aa2a3" />
+    <file url="file://$PROJECT_DIR$/DatabaseProject1/Leetcode_practice/leetcode_1164.sql" value="27b71625-eb6d-4706-92f6-3e25da1aa2a3" />
+    <file url="file://$PROJECT_DIR$/DatabaseProject1/Pivot_Practice.sql" value="27b71625-eb6d-4706-92f6-3e25da1aa2a3" />
+    <file url="file://$PROJECT_DIR$/DatabaseProject1/Script1.sql" value="27b71625-eb6d-4706-92f6-3e25da1aa2a3" />
+  </component>
+</project>

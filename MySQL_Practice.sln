@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{42EA0DBD-9CF1-443E-919E-BE9C484E4577}") = "DatabaseProject1", "DatabaseProject1\DatabaseProject1.sqlproj", "{F2A65C62-1060-457A-88F3-17690420B118}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2A65C62-1060-457A-88F3-17690420B118}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2A65C62-1060-457A-88F3-17690420B118}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2A65C62-1060-457A-88F3-17690420B118}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2A65C62-1060-457A-88F3-17690420B118}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
