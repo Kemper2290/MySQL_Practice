@@ -28,10 +28,12 @@ from products_1164;
 with cte as (
 select *,
 row_number() over(partition by product_id order by
-                    case when change_date <= '2019-08-16' then change_date
+                    (case when change_date <= '2019-08-16' then change_date
                     else null
-                    end desc) as rnk#,
-#count(*) over(partition by product_id ) as max_rnk
+                    end) desc) as rnk,
+count(*) over(partition by product_id ) as max_rnk,
+case when change_date <= '2019-08-16' then change_date
+    else null end as test_date
 
 from products_1164
 
@@ -39,17 +41,17 @@ from products_1164
 cte2 as (
 select *,
 case
-    when rnk = max_rnk and change_date > '2019-08-16' and max_rnk = 1 then 10
+    when rnk = 1 and change_date > '2019-08-16' then 10
     else new_price
     end as final_price
 
 from cte
 
 )
-#select product_id,final_price as price
-select *
-from cte
-#where rnk=max_rnk
+select product_id,final_price as price
+#select *
+from cte2
+where rnk=1
 ;
 
 
