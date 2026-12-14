@@ -22,7 +22,15 @@ select *
 from products_1164;
 
 
+/*
+ Initially, all products have price 10.
 
+Write a solution to find the prices of all products on the date 2019-08-16.
+
+Return the result table in any order.
+
+The result format is in the following example.
+ */
 
 
 with cte as (
