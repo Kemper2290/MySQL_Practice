@@ -10,6 +10,7 @@
       <Content Include="LeetCodeProblems.sql" />
       <Content Include="Leetcode_practice\leetcode_1164.sql" />
       <Content Include="Leetcode_practice\leetcode_1204.sql" />
+      <Content Include="Leetcode_practice\leetcode_1341.sql" />
       <Content Include="Leetcode_practice\leetcode_1907.sql" />
       <Content Include="Leetcode_practice\leetcode_1978.sql" />
       <Content Include="Leetcode_practice\leetcode_626.sql" />
